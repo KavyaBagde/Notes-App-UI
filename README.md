@@ -112,6 +112,11 @@ and custom theme objects for dynamic styling.
 
 ---
 
+## Demo video link
+[text](https://youtube.com/shorts/qogZhNv-Sak)
+
+---
+
 # Installation
 
 Clone the repository:
