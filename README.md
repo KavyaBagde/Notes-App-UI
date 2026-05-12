@@ -113,7 +113,7 @@ and custom theme objects for dynamic styling.
 ---
 
 ## Demo video link
-[text](https://youtube.com/shorts/qogZhNv-Sak)
+[Demo Video](https://youtube.com/shorts/qogZhNv-Sak)
 
 ---
 
